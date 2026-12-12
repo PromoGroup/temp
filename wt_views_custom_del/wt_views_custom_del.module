@@ -1,0 +1,23 @@
+<?php
+
+/**
+* Now file\code modules/~wt/wt_views_custom_del/js/viewsCustomDel.js called from view
+* 	manually as {% include '/modules/~wt/wt_views_custom_del/files/header.twig' %}
+* 
+*/
+
+/**
+ * Attach viewsCustomDel.js
+ * Implements hook_page_attachments().
+ */
+function wt_views_custom_del_page_attachments(array &$attachments){ //_dsm('f.wt_views_custom_del_page_attachments');
+	if( \Drupal::currentUser()->hasPermission('administer views') ){ $routeMatch = \Drupal::routeMatch(); //dump($routeMatch);
+		//$view = $routeMatch->getParameter('view'); dump($view);
+		/*if( $routeMatch->getRouteName() === 'entity.view.edit_display_form' && ($view = $routeMatch->getParameter('view'))
+			&& preg_match('/^(?:watchdog|test_content)$/', $view->id()) ){ _dsm('if.editView');*/
+		if( ($viewId = $routeMatch->getParameter('view_id')) /*if is views*/
+			&& preg_match('/^(?:watchdog|test_content)$/', $viewId) ){ //_dsm($viewId .'/'. $routeMatch->getParameter('display_id') );
+				$attachments['#attached']['library'][] = 'wt_views_custom_del/views_custom_del';
+		}
+	}
+}

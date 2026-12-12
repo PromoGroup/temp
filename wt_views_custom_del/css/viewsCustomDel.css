@@ -1,0 +1,5 @@
+@media only screen and (max-width: 0) { /* v.old: views field */
+	.delRowJS.views-field { display:none; /*visibility:hidden;*/ } .delRowJSlink { cursor:not-allowed; } /*visibility in script twigPHP area_2 */
+}
+.delRowJS .dLink { color: red; }
+/*sticky virtual column rowsDel*/ .views-table th.delRowJS, .views-table td.delRowJS { position:sticky; right:0; background:white; z-index:2; }
