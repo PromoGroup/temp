@@ -1,7 +1,0 @@
-emaillog.configuration:
-  path: '/admin/config/development/emaillog'
-  defaults:
-    _title: 'Emaillog (logging_alerts) settings' #WT+: add title on configPage
-    _form: '\Drupal\emaillog\Form\EmaillogConfigForm'
-  requirements:
-    _permission: 'administer site configuration'

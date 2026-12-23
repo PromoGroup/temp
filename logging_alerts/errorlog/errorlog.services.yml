@@ -1,6 +1,0 @@
-services:
-  logger.errorlog:
-    class: Drupal\errorlog\Logger\ErrorLogMessageFormatter
-    arguments: ['@config.factory', '@renderer']
-    tags:
-      - { name: logger }
