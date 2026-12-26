@@ -1,0 +1,12 @@
+name: Device Geolocation
+type: module
+description: Provides visitor's geographical location using client device location source that implements W3C Geolocation API and Google Geocoding service.
+core_version_requirement: ^8.7.7 || ^9
+package: Location
+configure: smart_ip.settings
+dependencies:
+  - smart_ip:smart_ip
+# Information added by Drupal.org packaging script on 2021-09-16
+version: '8.x-4.2'
+project: 'smart_ip'
+datestamp: 1631777563

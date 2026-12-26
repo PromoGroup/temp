@@ -1,0 +1,12 @@
+name: Smart IP MaxMind GeoIP2 binary database
+type: module
+description: Uses MaxMind GeoIP2 binary database as Smart IP data source.
+core_version_requirement: ^8.7.7 || ^9
+package: Smart IP data source
+configure: smart_ip.settings
+dependencies:
+  - smart_ip:smart_ip
+# Information added by Drupal.org packaging script on 2021-09-16
+version: '8.x-4.2'
+project: 'smart_ip'
+datestamp: 1631777563

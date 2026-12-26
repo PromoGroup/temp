@@ -1,0 +1,10 @@
+name: Smart IP
+type: module
+description: Smart IP identify visitor's geographical location (longitude/latitude), country, region, city and postal code based on the IP address of the visitor.
+core_version_requirement: ^8.7.7 || ^9
+package: Location
+configure: smart_ip.settings
+# Information added by Drupal.org packaging script on 2021-09-16
+version: '8.x-4.2'
+project: 'smart_ip'
+datestamp: 1631777563
